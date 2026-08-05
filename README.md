@@ -14,6 +14,8 @@ Machine Learning • Computational Modeling • Healthcare AI • Mental Health 
 
 I am an undergraduate Computer Science and Engineering student at **BRAC University** with a strong passion for research in **Machine Learning**, **Computational Modeling**, and **Healthcare AI**. I enjoy exploring mathematical and computational approaches to solve complex real-world problems through data-driven methods. Whether I'm exploring new research, experimenting with ideas, or learning something unfamiliar, I'm always eager to question, learn, and grow.
 
+
+
 ## 🔬 Research Interests
 
 - Machine Learning
@@ -22,6 +24,8 @@ I am an undergraduate Computer Science and Engineering student at **BRAC Univers
 - Mental Health & Well-being
 - Data Analysis
 - Time Series Analysis
+
+
 
 ## 🛠 Tech Stack
 
@@ -47,6 +51,8 @@ I am an undergraduate Computer Science and Engineering student at **BRAC Univers
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
+
+
 ## ⭐ Featured Projects
 
 ### ❤️ Heart Disease Prediction using Machine Learning & Deep Learning
@@ -65,9 +71,13 @@ Machine learning models for multiclass software quality classification using sta
 🔗 **Repository:**  
 https://github.com/alena-tomo/software-quality-classification-using-ml
 
+
+
 ## 🌿 Beyond Academics
 
 When I'm not at my desk, you might find me immersed in the melodies of a violin, chasing stories through a camera lens, sketching quiet thoughts onto blank pages, or wandering through the mountains, where every trail reminds me how much more there is left to discover—not only as an aspiring researcher, but also as a person.
+
+
 
 ## 🤝 Open to Collaborate
 
@@ -81,6 +91,8 @@ I'm always open to collaborating on research, academic, and open-source projects
 - Time Series Analysis
 
 Whether it's a research idea, an academic collaboration, or an open-source contribution, I'd love to connect and learn together.
+
+
 
 ## 📫 Connect
 
