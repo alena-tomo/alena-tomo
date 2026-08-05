@@ -25,7 +25,7 @@ I am an undergraduate Computer Science and Engineering student at **BRAC Univers
 - Data Analysis
 - Time Series Analysis
 
-
+<br>
 
 ## 🛠 Tech Stack
 
@@ -51,7 +51,7 @@ I am an undergraduate Computer Science and Engineering student at **BRAC Univers
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-
+<br>
 
 ## ⭐ Featured Projects
 
@@ -71,13 +71,13 @@ Machine learning models for multiclass software quality classification using sta
 🔗 **Repository:**  
 https://github.com/alena-tomo/software-quality-classification-using-ml
 
-
+<br>
 
 ## 🌿 Beyond Academics
 
 When I'm not at my desk, you might find me immersed in the melodies of a violin, chasing stories through a camera lens, sketching quiet thoughts onto blank pages, or wandering through the mountains, where every trail reminds me how much more there is left to discover—not only as an aspiring researcher, but also as a person.
 
-
+<br>
 
 ## 🤝 Open to Collaborate
 
@@ -92,7 +92,7 @@ I'm always open to collaborating on research, academic, and open-source projects
 
 Whether it's a research idea, an academic collaboration, or an open-source contribution, I'd love to connect and learn together.
 
-
+<br>
 
 ## 📫 Connect
 
