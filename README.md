@@ -13,7 +13,9 @@ Machine Learning • Computational Modeling • Healthcare AI • Mental Health 
 ## 👩‍💻 About Me
 
 I am an undergraduate Computer Science and Engineering student at **BRAC University** with a strong passion for research in **Machine Learning**, **Computational Modeling**, and **Healthcare AI**. I enjoy exploring mathematical and computational approaches to solve complex real-world problems through data-driven methods. Whether I'm exploring new research, experimenting with ideas, or learning something unfamiliar, I'm always eager to question, learn, and grow.
-<br>
+
+<br><br>
+
 ## 🔬 Research Interests
 
 - Machine Learning
