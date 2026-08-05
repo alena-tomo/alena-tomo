@@ -49,20 +49,38 @@ I am an undergraduate Computer Science and Engineering student at **BRAC Univers
 
 ## ⭐ Featured Projects
 
-<a href="https://github.com/alena-tomo/heart-disease-prediction-using-machine-learning-and-deep-learning">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alena-tomo&repo=heart-disease-prediction-using-machine-learning-and-deep-learning&theme=default" />
-</a>
+### ❤️ Heart Disease Prediction using Machine Learning & Deep Learning
 
-<br><br>
+Comparative evaluation of machine learning and deep learning models for cardiovascular disease prediction using clinical data.
 
-<a href="https://github.com/alena-tomo/software-quality-classification-using-ml">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alena-tomo&repo=software-quality-classification-using-ml&theme=default" />
-</a>
+🔗 **Repository:**  
+https://github.com/alena-tomo/heart-disease-prediction-using-machine-learning-and-deep-learning
 
+---
+
+### 💻 Software Quality Classification using Machine Learning
+
+Machine learning models for multiclass software quality classification using static software metrics.
+
+🔗 **Repository:**  
+https://github.com/alena-tomo/software-quality-classification-using-ml
 
 ## 🌿 Beyond Academics
 
 When I'm not at my desk, you might find me immersed in the melodies of a violin, chasing stories through a camera lens, sketching quiet thoughts onto blank pages, or wandering through the mountains, where every trail reminds me how much more there is left to discover—not only as an aspiring researcher, but also as a person.
+
+## 🤝 Open to Collaborate
+
+I'm always open to collaborating on research, academic, and open-source projects involving:
+
+- Machine Learning
+- Computational Modeling
+- Healthcare AI
+- Mental Health & Well-being
+- Data Analysis
+- Time Series Analysis
+
+Whether it's a research idea, an academic collaboration, or an open-source contribution, I'd love to connect and learn together.
 
 ## 📫 Connect
 
